@@ -1,0 +1,29 @@
+[project]
+name = "open-strength-catalog"
+version = "0.1.0"
+description = "Open, searchable strength training catalog (JSON, Markdown, and Garmin Connect IQ / TrainZilla models) with LiftVault spreadsheet ingestion"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.10.0",
+    "rapidfuzz>=3.10.0",
+    "typer>=0.15.0",
+    "rich>=13.9.0",
+    "httpx>=0.28.0",
+    "openpyxl>=3.1.5",
+    "beautifulsoup4>=4.12.0",
+    "garmin-fit-sdk>=21.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+catalog-cli = "src.cli:app"
+scrape-liftvault = "src.cli:app"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

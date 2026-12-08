@@ -1,0 +1,1777 @@
+{
+  "title": "Wendler 5/3/1 Boring But Big (BBB)",
+  "author": "Jim Wendler",
+  "description": "Classic 3-week 5/3/1 wave progression (65/75/85%, 70/80/90%, 75/85/95% TM with AMRAPs) paired with 5x10 @ 50% TM Boring But Big supplemental volume.",
+  "weeks": [
+    {
+      "week_number": 1,
+      "days": [
+        {
+          "day_number": 1,
+          "title": "Press Day",
+          "exercises": [
+            {
+              "id": "press",
+              "raw_name": "Press",
+              "garmin_category": "SHOULDER_PRESS",
+              "garmin_exercise": "OVERHEAD_BARBELL_PRESS",
+              "display_name": "Barbell Overhead Press",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 65.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 65% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 75.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 75% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 5,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 85.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 85% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "press_bbb",
+              "raw_name": "Press (BBB 5x10)",
+              "garmin_category": "SHOULDER_PRESS",
+              "garmin_exercise": "OVERHEAD_BARBELL_PRESS",
+              "display_name": "Barbell Overhead Press",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        },
+        {
+          "day_number": 2,
+          "title": "Deadlift Day",
+          "exercises": [
+            {
+              "id": "deadlift",
+              "raw_name": "Deadlift",
+              "garmin_category": "DEADLIFT",
+              "garmin_exercise": "DEADLIFT",
+              "display_name": "Deadlift",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 65.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 65% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 75.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 75% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 5,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 85.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 85% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "deadlift_bbb",
+              "raw_name": "Deadlift (BBB 5x10)",
+              "garmin_category": "DEADLIFT",
+              "garmin_exercise": "DEADLIFT",
+              "display_name": "Deadlift",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        },
+        {
+          "day_number": 3,
+          "title": "Bench Day",
+          "exercises": [
+            {
+              "id": "bench",
+              "raw_name": "Bench",
+              "garmin_category": "BENCH_PRESS",
+              "garmin_exercise": "BARBELL_BENCH_PRESS",
+              "display_name": "Barbell Bench Press",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 65.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 65% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 75.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 75% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 5,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 85.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 85% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "bench_bbb",
+              "raw_name": "Bench (BBB 5x10)",
+              "garmin_category": "BENCH_PRESS",
+              "garmin_exercise": "BARBELL_BENCH_PRESS",
+              "display_name": "Barbell Bench Press",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        },
+        {
+          "day_number": 4,
+          "title": "Squat Day",
+          "exercises": [
+            {
+              "id": "squat",
+              "raw_name": "Squat",
+              "garmin_category": "SQUAT",
+              "garmin_exercise": "SQUAT",
+              "display_name": "Squat",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 65.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 65% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 75.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 75% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 5,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 85.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 85% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "squat_bbb",
+              "raw_name": "Squat (BBB 5x10)",
+              "garmin_category": "SQUAT",
+              "garmin_exercise": "SQUAT",
+              "display_name": "Squat",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        }
+      ]
+    },
+    {
+      "week_number": 2,
+      "days": [
+        {
+          "day_number": 1,
+          "title": "Press Day",
+          "exercises": [
+            {
+              "id": "press",
+              "raw_name": "Press",
+              "garmin_category": "SHOULDER_PRESS",
+              "garmin_exercise": "OVERHEAD_BARBELL_PRESS",
+              "display_name": "Barbell Overhead Press",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 70.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 70% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 80.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 80% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 3,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 90.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 90% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "press_bbb",
+              "raw_name": "Press (BBB 5x10)",
+              "garmin_category": "SHOULDER_PRESS",
+              "garmin_exercise": "OVERHEAD_BARBELL_PRESS",
+              "display_name": "Barbell Overhead Press",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        },
+        {
+          "day_number": 2,
+          "title": "Deadlift Day",
+          "exercises": [
+            {
+              "id": "deadlift",
+              "raw_name": "Deadlift",
+              "garmin_category": "DEADLIFT",
+              "garmin_exercise": "DEADLIFT",
+              "display_name": "Deadlift",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 70.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 70% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 80.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 80% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 3,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 90.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 90% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "deadlift_bbb",
+              "raw_name": "Deadlift (BBB 5x10)",
+              "garmin_category": "DEADLIFT",
+              "garmin_exercise": "DEADLIFT",
+              "display_name": "Deadlift",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        },
+        {
+          "day_number": 3,
+          "title": "Bench Day",
+          "exercises": [
+            {
+              "id": "bench",
+              "raw_name": "Bench",
+              "garmin_category": "BENCH_PRESS",
+              "garmin_exercise": "BARBELL_BENCH_PRESS",
+              "display_name": "Barbell Bench Press",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 70.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 70% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 80.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 80% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 3,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 90.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 90% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "bench_bbb",
+              "raw_name": "Bench (BBB 5x10)",
+              "garmin_category": "BENCH_PRESS",
+              "garmin_exercise": "BARBELL_BENCH_PRESS",
+              "display_name": "Barbell Bench Press",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        },
+        {
+          "day_number": 4,
+          "title": "Squat Day",
+          "exercises": [
+            {
+              "id": "squat",
+              "raw_name": "Squat",
+              "garmin_category": "SQUAT",
+              "garmin_exercise": "SQUAT",
+              "display_name": "Squat",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 70.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 70% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 80.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 80% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 3,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 90.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 90% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "squat_bbb",
+              "raw_name": "Squat (BBB 5x10)",
+              "garmin_category": "SQUAT",
+              "garmin_exercise": "SQUAT",
+              "display_name": "Squat",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        }
+      ]
+    },
+    {
+      "week_number": 3,
+      "days": [
+        {
+          "day_number": 1,
+          "title": "Press Day",
+          "exercises": [
+            {
+              "id": "press",
+              "raw_name": "Press",
+              "garmin_category": "SHOULDER_PRESS",
+              "garmin_exercise": "OVERHEAD_BARBELL_PRESS",
+              "display_name": "Barbell Overhead Press",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 75.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 75% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 85.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 85% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 1,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 95.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 95% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "press_bbb",
+              "raw_name": "Press (BBB 5x10)",
+              "garmin_category": "SHOULDER_PRESS",
+              "garmin_exercise": "OVERHEAD_BARBELL_PRESS",
+              "display_name": "Barbell Overhead Press",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        },
+        {
+          "day_number": 2,
+          "title": "Deadlift Day",
+          "exercises": [
+            {
+              "id": "deadlift",
+              "raw_name": "Deadlift",
+              "garmin_category": "DEADLIFT",
+              "garmin_exercise": "DEADLIFT",
+              "display_name": "Deadlift",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 75.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 75% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 85.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 85% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 1,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 95.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 95% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "deadlift_bbb",
+              "raw_name": "Deadlift (BBB 5x10)",
+              "garmin_category": "DEADLIFT",
+              "garmin_exercise": "DEADLIFT",
+              "display_name": "Deadlift",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        },
+        {
+          "day_number": 3,
+          "title": "Bench Day",
+          "exercises": [
+            {
+              "id": "bench",
+              "raw_name": "Bench",
+              "garmin_category": "BENCH_PRESS",
+              "garmin_exercise": "BARBELL_BENCH_PRESS",
+              "display_name": "Barbell Bench Press",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 75.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 75% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 85.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 85% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 1,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 95.0,
+                  "rest_seconds": 120,
+                  "notes": "@ 95% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "bench_bbb",
+              "raw_name": "Bench (BBB 5x10)",
+              "garmin_category": "BENCH_PRESS",
+              "garmin_exercise": "BARBELL_BENCH_PRESS",
+              "display_name": "Barbell Bench Press",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        },
+        {
+          "day_number": 4,
+          "title": "Squat Day",
+          "exercises": [
+            {
+              "id": "squat",
+              "raw_name": "Squat",
+              "garmin_category": "SQUAT",
+              "garmin_exercise": "SQUAT",
+              "display_name": "Squat",
+              "order": 1,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 5,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 75.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 75% TM"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 3,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 85.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 85% TM"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 1,
+                  "is_amrap": true,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 95.0,
+                  "rest_seconds": 180,
+                  "notes": "@ 95% TM (AMRAP)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            },
+            {
+              "id": "squat_bbb",
+              "raw_name": "Squat (BBB 5x10)",
+              "garmin_category": "SQUAT",
+              "garmin_exercise": "SQUAT",
+              "display_name": "Squat",
+              "order": 2,
+              "sets": [
+                {
+                  "set_number": 1,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 2,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 3,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 4,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                },
+                {
+                  "set_number": 5,
+                  "target_reps": 10,
+                  "is_amrap": false,
+                  "is_warmup": false,
+                  "is_time_based": false,
+                  "duration_seconds": null,
+                  "target_weight": null,
+                  "weight_unit": "pound",
+                  "rpe": null,
+                  "percentage_1rm": 50.0,
+                  "rest_seconds": 90,
+                  "notes": "@ 50% TM (Boring But Big)"
+                }
+              ],
+              "is_superset": false,
+              "superset_group_id": null,
+              "notes": null
+            }
+          ],
+          "notes": null
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "slug": "531_bbb",
+    "source": "liftvault",
+    "source_url": "https://liftvault.com/programs/strength/531-bbb/",
+    "sheet_url": "https://docs.google.com/spreadsheets/d/14chHPrwniDShA7viLb2InETXc_BpzWD_fCzq8XR_t1U",
+    "days_per_week": 4,
+    "total_weeks": 3,
+    "split": "4-Day Main Lift + 5x10",
+    "goal": "Strength & Mass",
+    "level": "Intermediate",
+    "accent_color": "#FF6D00",
+    "equipment": [
+      "Barbell"
+    ]
+  }
+}

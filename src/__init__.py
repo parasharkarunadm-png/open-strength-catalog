@@ -1,0 +1,1 @@
+"""Open Strength Catalog package."""
